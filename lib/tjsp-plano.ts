@@ -1,10 +1,9 @@
-// Plano do curso TJSP. Módulo n = TITULOS[n - 1]. No banco: track 'tjsp', week = 100 + bloco, day_number = n.
-// Bloco I (Português) vai do módulo 1 ao 17; Bloco II (Específicos), do 18 ao 65; Bloco III (Gerais), do 66 ao 78.
-// Os módulos 1 a 15 já existem e os títulos abaixo correspondem ao conteúdo de cada um.
-const parte = (nome: string, qtd: number) => Array.from({ length: qtd }, (_, i) => `${nome} — parte ${i + 1}`);
-
+// Plano do curso TJSP. No banco: track 'tjsp', week = 100 + bloco, day_number = número do módulo.
+// Bloco I (Português) vai do módulo 1 ao 59; Bloco II (Específicos), do 60 ao 107; Bloco III (Gerais), do 108 ao 120.
+// Módulos 1 a 21: já desenvolvidos (títulos conferidos com o conteúdo). Módulos 22 a 59: planejamento de Português.
+// A página usa o bloco gravado no banco para os módulos que já existem; este plano vale para os títulos "Em breve".
 export const TITULOS: string[] = [
-  // Bloco I — Língua Portuguesa (1–17)
+  // Bloco I — Língua Portuguesa (1–59)
   "Interpretação, compreensão, inferência e ponto de vista", // 1
   "Estrutura textual, coesão, coerência, referenciação e conectivos", // 2
   "Significação contextual, sinônimos, antônimos, denotação e conotação", // 3
@@ -21,53 +20,116 @@ export const TITULOS: string[] = [
   "Sintaxe da oração: sujeito, predicado, complementos e termos acessórios", // 14
   "Sintaxe do período composto: coordenação e subordinação", // 15
   "Interpretação de textos (aprofundamento para a banca)", // 16
-  "Revisão geral e simulado de Português (15 questões)", // 17
-  // Bloco II — Conhecimentos Específicos (18–65)
-  "Direito Penal — arts. 1º a 12 (aplicação da lei penal)", // 18
-  "Direito Penal — arts. 100 a 106 (ação penal)", // 19
-  "Direito Penal — arts. 107 a 121 (extinção da punibilidade e crimes contra a vida)", // 20
-  "Direito Penal — art. 129 (lesão corporal)", // 21
-  "Direito Penal — arts. 150 e 154 (violação de domicílio e segredo profissional)", // 22
-  "Direito Penal — arts. 293 a 305 (crimes documentais e falsidades)", // 23
-  "Direito Penal — arts. 307, 308 e 311-A", // 24
-  "Direito Penal — arts. 312 a 317 (crimes praticados por funcionário público)", // 25
-  "Direito Penal — arts. 319 a 333, 336, 337, 339 a 347, 357 e 359", // 26
-  "Processo Penal — arts. 24 a 42 (ação penal e disposições iniciais)", // 27
-  "Processo Penal — arts. 61 a 74 e 112 (competência)", // 28
-  "Processo Penal — arts. 125 a 131 (medidas assecuratórias)", // 29
-  "Processo Penal — arts. 156, 185, 202 a 204 e 218 a 225 (provas)", // 30
-  "Processo Penal — arts. 240 a 250 e 274 (busca e apreensão)", // 31
-  "Processo Penal — arts. 283 a 303 (prisão)", // 32
-  "Processo Penal — arts. 351 a 363 e 370 a 372 (citações e intimações)", // 33
-  "Processo Penal — arts. 396, 396-A e 406", // 34
-  "Processo Penal — Tribunal do Júri, arts. 436 a 446 e 485 a 487", // 35
-  "Processo Penal — arts. 513 a 518 (crimes funcionais)", // 36
-  "Processo Penal — arts. 563 a 570 (nulidades)", // 37
-  "Processo Penal — recursos, habeas corpus e disposições gerais", // 38
-  "Lei 9.099/1995 — Juizados Especiais Criminais", // 39
-  ...parte("Direito Processual Civil", 10), // 40–49
-  ...parte("Direito Constitucional", 4), // 50–53
-  ...parte("Direito Administrativo e Estatuto dos Funcionários Públicos de SP", 3), // 54–56
-  ...parte("Direito Civil", 4), // 57–60
-  ...parte("Legislação Especial e Normas da Corregedoria do TJSP", 5), // 61–65
-  // Bloco III — Conhecimentos Gerais (66–78)
-  "Estatuto da Pessoa com Deficiência — Lei 13.146/2015", // 66
-  "Atualidades — política, economia, sociedade, cultura e acontecimentos nacionais e internacionais", // 67
-  "Matemática — operações, divisibilidade, porcentagem, proporção e regra de três", // 68
-  "Matemática — médias, juros simples, equações e sistemas", // 69
-  "Matemática — gráficos, medidas, geometria e situações-problema", // 70
-  "Raciocínio lógico — proposições e estruturas lógicas", // 71
-  "Raciocínio lógico — argumentação e diagramas", // 72
-  "Raciocínio lógico — sequências numéricas e figurais", // 73
-  "Informática — Windows e gerenciamento de arquivos", // 74
-  "Informática — Word e formatação de documentos", // 75
-  "Informática — Excel, células, fórmulas, funções e gráficos", // 76
-  "Informática — Teams, OneDrive, correio eletrônico e Internet", // 77
-  "Revisão final geral + simulados no padrão do edital", // 78
+  "Semântica: significação das palavras e relações de sentido (reforço)", // 17
+  "Ortografia oficial, acentuação gráfica e emprego do hífen", // 18
+  "Concordância verbal e nominal: regras avançadas e casos especiais", // 19
+  "Regência verbal e nominal, crase e relações entre regência e sentido", // 20
+  "Colocação pronominal: próclise, ênclise, mesóclise e construções especiais", // 21
+  "Preposições, conjunções e interjeições: classificação, emprego e relações de sentido", // 22
+  "Emprego das classes de palavras no contexto: flexões, formação de palavras e identificação morfológica", // 23
+  "Verbos e advérbios: revisão aprofundada, conjugação, correlação verbal e efeitos de sentido", // 24
+  "Estrutura e formação das palavras: radical, afixos, derivação, composição e famílias de palavras", // 25
+  "Pontuação — aprofundamento completo: vírgula, ponto e vírgula, dois-pontos, travessão, parênteses, aspas e alteração de sentido", // 26
+  "Frase, oração e período: conceitos, estrutura e identificação de verbos", // 27
+  "Termos essenciais da oração: sujeito e predicado, classificação do sujeito", // 28
+  "Termos integrantes da oração: objetos, complemento nominal, agente da passiva e predicativo", // 29
+  "Termos acessórios da oração: adjunto adnominal, adjunto adverbial, aposto e vocativo", // 30
+  "Predicação verbal: transitivos, intransitivos, de ligação e predicativo em contexto", // 31
+  "Período simples e período composto: identificação, estrutura e relações sintáticas", // 32
+  "Orações coordenadas: assindéticas e sindéticas", // 33
+  "Orações subordinadas substantivas", // 34
+  "Orações subordinadas adjetivas: restritivas, explicativas e efeitos da pontuação", // 35
+  "Orações subordinadas adverbiais", // 36
+  "Orações reduzidas: infinitivo, gerúndio e particípio", // 37
+  "Valores e funções das conjunções: causa, consequência, condição, concessão, oposição, conclusão e finalidade", // 38
+  "Pronomes relativos e suas funções sintáticas: que, quem, cujo, onde, o qual", // 39
+  "Vozes verbais: ativa, passiva analítica, passiva sintética e reflexiva", // 40
+  "Discurso direto, indireto e indireto livre", // 41
+  "Coesão textual: referenciação, substituição, repetição, elipse, anáfora, catáfora e conectivos", // 42
+  "Coerência textual: relações lógicas, contradições, progressão temática e unidade", // 43
+  "Reescrita de frases e substituição de expressões: preservação do sentido e equivalência sintática", // 44
+  "Paralelismo sintático e semântico", // 45
+  "Ambiguidade sintática: identificação, causas e reescrita de períodos ambíguos", // 46
+  "Ortografia oficial: emprego de letras, grafias semelhantes e palavras frequentemente confundidas", // 47
+  "Acentuação gráfica: oxítonas, paroxítonas, proparoxítonas, hiatos e acentos diferenciais", // 48
+  "Novo Acordo Ortográfico: hífen, prefixos, sufixos e alterações ortográficas", // 49
+  "Emprego do hífen e casos especiais: prefixação, composição e exceções", // 50
+  "Revisão geral de morfologia e classes de palavras, com identificação contextual", // 51
+  "Revisão geral de sintaxe, funções sintáticas e análise de períodos", // 52
+  "Revisão integrada: concordância, regência, crase e colocação pronominal", // 53
+  "Revisão integrada: pontuação, orações subordinadas e coordenadas", // 54
+  "Interpretação textual avançada: textos longos, inferências, argumentação e questões difíceis", // 55
+  "Reescrita, equivalência de sentido, substituição de conectivos e correção gramatical", // 56
+  "Questões integradas VUNESP: gramática e interpretação", // 57
+  "Simulado completo de Português — nível TJSP (15 questões, gabarito comentado)", // 58
+  "Revisão final estratégica de Português: erros recorrentes e pontos de atenção", // 59
+  // Bloco II — Conhecimentos Específicos (60–107)
+  "Direito Penal — arts. 1º a 12 (aplicação da lei penal)", // 60
+  "Direito Penal — arts. 100 a 106 (ação penal)", // 61
+  "Direito Penal — arts. 107 a 121 (extinção da punibilidade e crimes contra a vida)", // 62
+  "Direito Penal — art. 129 (lesão corporal)", // 63
+  "Direito Penal — arts. 150 e 154 (violação de domicílio e segredo profissional)", // 64
+  "Direito Penal — arts. 293 a 305 (crimes documentais e falsidades)", // 65
+  "Direito Penal — arts. 307, 308 e 311-A", // 66
+  "Direito Penal — arts. 312 a 317 (crimes praticados por funcionário público)", // 67
+  "Direito Penal — arts. 319 a 333, 336, 337, 339 a 347, 357 e 359", // 68
+  "Processo Penal — arts. 24 a 42 (ação penal e disposições iniciais)", // 69
+  "Processo Penal — arts. 61 a 74 e 112 (competência)", // 70
+  "Processo Penal — arts. 125 a 131 (medidas assecuratórias)", // 71
+  "Processo Penal — arts. 156, 185, 202 a 204 e 218 a 225 (provas)", // 72
+  "Processo Penal — arts. 240 a 250 e 274 (busca e apreensão)", // 73
+  "Processo Penal — arts. 283 a 303 (prisão)", // 74
+  "Processo Penal — arts. 351 a 363 e 370 a 372 (citações e intimações)", // 75
+  "Processo Penal — arts. 396, 396-A e 406", // 76
+  "Processo Penal — Tribunal do Júri, arts. 436 a 446 e 485 a 487", // 77
+  "Processo Penal — arts. 513 a 518 (crimes funcionais)", // 78
+  "Processo Penal — arts. 563 a 570 (nulidades)", // 79
+  "Processo Penal — recursos, habeas corpus e disposições gerais", // 80
+  "Lei 9.099/1995 — Juizados Especiais Criminais", // 81
+  "Direito Processual Civil — parte 1", // 82
+  "Direito Processual Civil — parte 2", // 83
+  "Direito Processual Civil — parte 3", // 84
+  "Direito Processual Civil — parte 4", // 85
+  "Direito Processual Civil — parte 5", // 86
+  "Direito Processual Civil — parte 6", // 87
+  "Direito Processual Civil — parte 7", // 88
+  "Direito Processual Civil — parte 8", // 89
+  "Direito Processual Civil — parte 9", // 90
+  "Direito Processual Civil — parte 10", // 91
+  "Direito Constitucional — parte 1", // 92
+  "Direito Constitucional — parte 2", // 93
+  "Direito Constitucional — parte 3", // 94
+  "Direito Constitucional — parte 4", // 95
+  "Direito Administrativo e Estatuto dos Funcionários Públicos de SP — parte 1", // 96
+  "Direito Administrativo e Estatuto dos Funcionários Públicos de SP — parte 2", // 97
+  "Direito Administrativo e Estatuto dos Funcionários Públicos de SP — parte 3", // 98
+  "Direito Civil — parte 1", // 99
+  "Direito Civil — parte 2", // 100
+  "Direito Civil — parte 3", // 101
+  "Direito Civil — parte 4", // 102
+  "Legislação Especial e Normas da Corregedoria do TJSP — parte 1", // 103
+  "Legislação Especial e Normas da Corregedoria do TJSP — parte 2", // 104
+  "Legislação Especial e Normas da Corregedoria do TJSP — parte 3", // 105
+  "Legislação Especial e Normas da Corregedoria do TJSP — parte 4", // 106
+  "Legislação Especial e Normas da Corregedoria do TJSP — parte 5", // 107
+  // Bloco III — Conhecimentos Gerais (108–120)
+  "Estatuto da Pessoa com Deficiência — Lei 13.146/2015", // 108
+  "Atualidades — política, economia, sociedade, cultura e acontecimentos nacionais e internacionais", // 109
+  "Matemática — operações, divisibilidade, porcentagem, proporção e regra de três", // 110
+  "Matemática — médias, juros simples, equações e sistemas", // 111
+  "Matemática — gráficos, medidas, geometria e situações-problema", // 112
+  "Raciocínio lógico — proposições e estruturas lógicas", // 113
+  "Raciocínio lógico — argumentação e diagramas", // 114
+  "Raciocínio lógico — sequências numéricas e figurais", // 115
+  "Informática — Windows e gerenciamento de arquivos", // 116
+  "Informática — Word e formatação de documentos", // 117
+  "Informática — Excel, células, fórmulas, funções e gráficos", // 118
+  "Informática — Teams, OneDrive, correio eletrônico e Internet", // 119
+  "Revisão final geral + simulados no padrão do edital", // 120
 ];
 
 export const BLOCOS = [
-  { n: 1, numeral: "I", titulo: "Língua Portuguesa", info: "15 questões", de: 1, ate: 17 },
-  { n: 2, numeral: "II", titulo: "Conhecimentos Específicos", info: "40 questões", de: 18, ate: 65 },
-  { n: 3, numeral: "III", titulo: "Conhecimentos Gerais", info: "15 questões: atualidades, matemática, raciocínio lógico e informática", de: 66, ate: 78 },
+  { n: 1, numeral: "I", titulo: "Língua Portuguesa", info: "15 questões", de: 1, ate: 59 },
+  { n: 2, numeral: "II", titulo: "Conhecimentos Específicos", info: "40 questões", de: 60, ate: 107 },
+  { n: 3, numeral: "III", titulo: "Conhecimentos Gerais", info: "15 questões: atualidades, matemática, raciocínio lógico e informática", de: 108, ate: 120 },
 ];
