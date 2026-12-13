@@ -1,6 +1,8 @@
 // Plano do curso TJSP. No banco: track 'tjsp', week = 100 + bloco, day_number = número do módulo.
 // Bloco I (Português) vai do módulo 1 ao 59; Bloco II (Específicos), do 60 ao 107; Bloco III (Gerais), do 108 ao 120.
-// Módulos 1 a 21: já desenvolvidos (títulos conferidos com o conteúdo). Módulos 22 a 59: planejamento de Português.
+// Módulos 1 a 22: já desenvolvidos (títulos conferidos com o conteúdo). Módulos 23 a 46: planejamento do usuário.
+// Módulos 47 a 50: complementos de morfologia (preposição/conjunção/interjeição, classes no contexto, verbos e advérbios, formação de palavras).
+// Módulos 51 a 59: revisões e simulados de Português.
 // A página usa o bloco gravado no banco para os módulos que já existem; este plano vale para os títulos "Em breve".
 export const TITULOS: string[] = [
   // Bloco I — Língua Portuguesa (1–59)
@@ -25,35 +27,35 @@ export const TITULOS: string[] = [
   "Concordância verbal e nominal: regras avançadas e casos especiais", // 19
   "Regência verbal e nominal, crase e relações entre regência e sentido", // 20
   "Colocação pronominal: próclise, ênclise, mesóclise e construções especiais", // 21
-  "Preposições, conjunções e interjeições: classificação, emprego e relações de sentido", // 22
-  "Emprego das classes de palavras no contexto: flexões, formação de palavras e identificação morfológica", // 23
-  "Verbos e advérbios: revisão aprofundada, conjugação, correlação verbal e efeitos de sentido", // 24
-  "Estrutura e formação das palavras: radical, afixos, derivação, composição e famílias de palavras", // 25
-  "Pontuação — aprofundamento completo: vírgula, ponto e vírgula, dois-pontos, travessão, parênteses, aspas e alteração de sentido", // 26
-  "Frase, oração e período: conceitos, estrutura e identificação de verbos", // 27
-  "Termos essenciais da oração: sujeito e predicado, classificação do sujeito", // 28
-  "Termos integrantes da oração: objetos, complemento nominal, agente da passiva e predicativo", // 29
-  "Termos acessórios da oração: adjunto adnominal, adjunto adverbial, aposto e vocativo", // 30
-  "Predicação verbal: transitivos, intransitivos, de ligação e predicativo em contexto", // 31
-  "Período simples e período composto: identificação, estrutura e relações sintáticas", // 32
-  "Orações coordenadas: assindéticas e sindéticas", // 33
-  "Orações subordinadas substantivas", // 34
-  "Orações subordinadas adjetivas: restritivas, explicativas e efeitos da pontuação", // 35
-  "Orações subordinadas adverbiais", // 36
-  "Orações reduzidas: infinitivo, gerúndio e particípio", // 37
-  "Valores e funções das conjunções: causa, consequência, condição, concessão, oposição, conclusão e finalidade", // 38
-  "Pronomes relativos e suas funções sintáticas: que, quem, cujo, onde, o qual", // 39
-  "Vozes verbais: ativa, passiva analítica, passiva sintética e reflexiva", // 40
-  "Discurso direto, indireto e indireto livre", // 41
-  "Coesão textual: referenciação, substituição, repetição, elipse, anáfora, catáfora e conectivos", // 42
-  "Coerência textual: relações lógicas, contradições, progressão temática e unidade", // 43
-  "Reescrita de frases e substituição de expressões: preservação do sentido e equivalência sintática", // 44
-  "Paralelismo sintático e semântico", // 45
-  "Ambiguidade sintática: identificação, causas e reescrita de períodos ambíguos", // 46
-  "Ortografia oficial: emprego de letras, grafias semelhantes e palavras frequentemente confundidas", // 47
-  "Acentuação gráfica: oxítonas, paroxítonas, proparoxítonas, hiatos e acentos diferenciais", // 48
-  "Novo Acordo Ortográfico: hífen, prefixos, sufixos e alterações ortográficas", // 49
-  "Emprego do hífen e casos especiais: prefixação, composição e exceções", // 50
+  "Pontuação — aprofundamento completo: vírgula, ponto e vírgula, dois-pontos, travessão, parênteses, aspas e alteração de sentido", // 22
+  "Frase, oração e período: conceitos, estrutura e identificação de verbos", // 23
+  "Termos essenciais da oração: sujeito e predicado, classificação do sujeito", // 24
+  "Termos integrantes da oração: objetos, complemento nominal, agente da passiva e predicativo", // 25
+  "Termos acessórios da oração: adjunto adnominal, adjunto adverbial, aposto e vocativo", // 26
+  "Predicação verbal: transitivos, intransitivos, de ligação e predicativo em contexto", // 27
+  "Período simples e período composto: identificação, estrutura e relações sintáticas", // 28
+  "Orações coordenadas: assindéticas e sindéticas", // 29
+  "Orações subordinadas substantivas", // 30
+  "Orações subordinadas adjetivas: restritivas, explicativas e efeitos da pontuação", // 31
+  "Orações subordinadas adverbiais", // 32
+  "Orações reduzidas: infinitivo, gerúndio e particípio", // 33
+  "Valores e funções das conjunções: causa, consequência, condição, concessão, oposição, conclusão e finalidade", // 34
+  "Pronomes relativos e suas funções sintáticas: que, quem, cujo, onde, o qual", // 35
+  "Vozes verbais: ativa, passiva analítica, passiva sintética e reflexiva", // 36
+  "Discurso direto, indireto e indireto livre", // 37
+  "Coesão textual: referenciação, substituição, repetição, elipse, anáfora, catáfora e conectivos", // 38
+  "Coerência textual: relações lógicas, contradições, progressão temática e unidade", // 39
+  "Reescrita de frases e substituição de expressões: preservação do sentido e equivalência sintática", // 40
+  "Paralelismo sintático e semântico", // 41
+  "Ambiguidade sintática: identificação, causas e reescrita de períodos ambíguos", // 42
+  "Ortografia oficial: emprego de letras, grafias semelhantes e palavras frequentemente confundidas", // 43
+  "Acentuação gráfica: oxítonas, paroxítonas, proparoxítonas, hiatos e acentos diferenciais", // 44
+  "Novo Acordo Ortográfico: hífen, prefixos, sufixos e alterações ortográficas", // 45
+  "Emprego do hífen e casos especiais: prefixação, composição e exceções", // 46
+  "Preposições, conjunções e interjeições: classificação, emprego e relações de sentido", // 47
+  "Emprego das classes de palavras no contexto: flexões, formação de palavras e identificação morfológica", // 48
+  "Verbos e advérbios: revisão aprofundada, conjugação, correlação verbal e efeitos de sentido", // 49
+  "Estrutura e formação das palavras: radical, afixos, derivação, composição e famílias de palavras", // 50
   "Revisão geral de morfologia e classes de palavras, com identificação contextual", // 51
   "Revisão geral de sintaxe, funções sintáticas e análise de períodos", // 52
   "Revisão integrada: concordância, regência, crase e colocação pronominal", // 53
